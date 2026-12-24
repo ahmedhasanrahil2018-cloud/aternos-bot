@@ -12,7 +12,7 @@ function createBot() {
     host: 'CozyCraftbyHasan.aternos.me',
     username: 'AFK_Bot',
     auth: 'offline',
-    version: '1.21.4',
+    version: '1.21.1',
     physicsEnabled: false // Prevents invalid movement packets from being sent!
   });
 
