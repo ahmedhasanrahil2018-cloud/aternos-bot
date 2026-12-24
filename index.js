@@ -10,10 +10,10 @@ http.createServer((req, res) => {
 function createBot() {
   const bot = mineflayer.createBot({
     host: 'CozyCraftbyHasan.aternos.me',
-    // No port needed! Mineflayer auto-detects Aternos's changing port every time
     username: 'AFK_Bot',
     auth: 'offline',
-    version: '1.21.4'
+    version: '1.21.4',
+    physicsEnabled: false // Prevents invalid movement packets from being sent!
   });
 
   bot.on('login', () => console.log('Bot joined the server!'));
@@ -24,9 +24,9 @@ function createBot() {
       bot.chat('/login BotPass123');
     }, 2000);
 
+    // Swing arm every 30s instead of jumping so no move packets are sent
     setInterval(() => {
-      bot.setControlState('jump', true);
-      setTimeout(() => bot.setControlState('jump', false), 500);
+      bot.swingArm();
     }, 30000);
   });
 
