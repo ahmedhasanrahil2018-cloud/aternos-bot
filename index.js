@@ -10,9 +10,9 @@ app.listen(PORT, () => console.log(`Web server listening on port ${PORT}`));
 // 2. Bot configuration
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'YOUR_SERVER.aternos.me', // Put your Aternos server IP here
+    host: 'CozyCraftbyHasan.aternos.me', // Put your Aternos server IP here
     port: 25565,                     // Put your Aternos port here
-    username: 'AFK_Bot',             // Bot username
+    username: 'AFK bot',             // Bot username
     auth: 'offline',                 // Cracked mode
     version: '1.21.4'                // Uses your ViaBackwards plugin to connect!
   });
