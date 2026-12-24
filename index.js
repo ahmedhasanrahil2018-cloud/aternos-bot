@@ -12,7 +12,7 @@ function createBot() {
   const bot = mineflayer.createBot({
     host: 'CozyCraftbyHasan.aternos.me', // Put your Aternos server IP here
     port: 25565,                     // Put your Aternos port here
-    username: 'AFK bot',             // Bot username
+    username: 'AFK_bot',             // Bot username
     auth: 'offline',                 // Cracked mode
     version: '1.21.4'                // Uses your ViaBackwards plugin to connect!
   });
